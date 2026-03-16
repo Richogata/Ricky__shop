@@ -14,3 +14,4 @@ Theme Shopify (Online Store 2.0) prêt à importer.
 - Header + footer configurables.
 
 Ensuite, envoie-moi la liste de tes produits et je les prépare pour intégration.
+# Ricky__shop
